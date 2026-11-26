@@ -1,0 +1,28 @@
+{
+  "name": "in-this-town",
+  "version": "0.1.0",
+  "private": true,
+  "description": "One sentence in, a blocky 'In this town' story Short out. Drawn in code.",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "sheet": "node scripts/sheet.mjs",
+    "render": "node scripts/render.mjs"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@remotion/cli": "4.0.539",
+    "@remotion/google-fonts": "4.0.539",
+    "@remotion/three": "4.0.539",
+    "@types/three": "0.187.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.539",
+    "three": "0.187.0",
+    "@remotion/bundler": "4.0.539",
+    "@remotion/renderer": "4.0.539"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}

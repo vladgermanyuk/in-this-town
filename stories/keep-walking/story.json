@@ -1,0 +1,2446 @@
+{
+ "title": "Keep Walking",
+ "badge": "GO",
+ "tail": 2.4,
+ "cast": {
+  "me": {
+   "skin": "#F2C7A0",
+   "shirt": "#E2483D",
+   "pants": "#2F3350",
+   "hair": "#3B2A22",
+   "hat": "cap",
+   "hatColor": "#2E6FD9",
+   "shoes": "#F6F1E7"
+  },
+  "girl": {
+   "skin": "#E9B58C",
+   "shirt": "#8E5BD9",
+   "pants": "#3D4A6B",
+   "hair": "#2B1B14",
+   "hairStyle": "long",
+   "hat": "beanie",
+   "hatColor": "#FFD23F",
+   "shoes": "#FFD23F"
+  },
+  "barber": {
+   "skin": "#E0A77E",
+   "shirt": "#F4F1EA",
+   "pants": "#6B7280",
+   "hair": "#C9C9C9",
+   "hairStyle": "none",
+   "tie": "#C0392B",
+   "shoes": "#22232A"
+  },
+  "bride": {
+   "skin": "#F6D2B4",
+   "shirt": "#FFFFFF",
+   "pants": "#F4F1EA",
+   "hair": "#D9A441",
+   "hairStyle": "long",
+   "hat": "veil",
+   "hatColor": "#FFFFFF",
+   "shoes": "#F4F1EA"
+  },
+  "groom": {
+   "skin": "#B97A56",
+   "shirt": "#2F3350",
+   "pants": "#2F3350",
+   "hair": "#24201F",
+   "hat": "tophat",
+   "hatColor": "#22232A",
+   "tie": "#FFFFFF"
+  }
+ },
+ "shots": [
+  {
+   "say": "In this town, nobody is allowed to stop walking.",
+   "note": "The whole square, all five people walking in different directions, GO over every head",
+   "time": "morning",
+   "cam": [
+    {
+     "on": "square",
+     "dist": 17,
+     "height": 6.4,
+     "angle": 8
+    },
+    {
+     "on": "square",
+     "dist": 11.5,
+     "height": 3.4,
+     "angle": -4
+    }
+   ],
+   "actors": [
+    {
+     "id": "me",
+     "at": [
+      -2.6,
+      0.1,
+      -19.6
+     ],
+     "face": 40,
+     "mood": "happy",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        0.4,
+        0.1,
+        -16.4
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "girl",
+     "at": [
+      2.8,
+      0.1,
+      -16.6
+     ],
+     "face": -120,
+     "mood": "happy",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        -0.6,
+        0.1,
+        -19.2
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "barber",
+     "at": [
+      -0.5,
+      0.1,
+      -21
+     ],
+     "face": -30,
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        -2.1,
+        0.1,
+        -17.8
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bride",
+     "at": [
+      1,
+      0.1,
+      -21
+     ],
+     "face": 20,
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        1.9,
+        0.1,
+        -17.6
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "groom",
+     "at": [
+      1.9,
+      0.1,
+      -21.2
+     ],
+     "face": 20,
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        2.8,
+        0.1,
+        -17.8
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    }
+   ],
+   "word": 0
+  },
+  {
+   "say": "We even sleep walking.",
+   "note": "Night street: me and the barber walk towards us fast asleep",
+   "time": "night",
+   "label": "3 AM",
+   "cam": [
+    {
+     "on": "me",
+     "dist": 4.6,
+     "height": 1.3,
+     "angle": 8,
+     "lookY": 1.8
+    },
+    {
+     "on": "me",
+     "dist": 4.3,
+     "height": 1.3,
+     "angle": 5,
+     "lookY": 1.8
+    }
+   ],
+   "actors": [
+    {
+     "id": "me",
+     "at": [
+      -0.5,
+      -3.5
+     ],
+     "face": 0,
+     "mood": "sleep",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        -0.5,
+        -1.6
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "barber",
+     "at": [
+      0.5,
+      -5.6
+     ],
+     "face": 0,
+     "mood": "sleep",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        0.5,
+        -3.7
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    }
+   ],
+   "word": 9
+  },
+  {
+   "say": "The barber cuts your hair walking backwards.",
+   "note": "I walk away from us, the barber walks backwards in front of me, facing us, arm on my hair",
+   "time": "day",
+   "cam": [
+    {
+     "on": [
+      "me",
+      "barber"
+     ],
+     "dist": 4.8,
+     "height": 1.8,
+     "angle": 28,
+     "lookY": 1.3
+    },
+    {
+     "on": [
+      "me",
+      "barber"
+     ],
+     "dist": 4.2,
+     "height": 1.7,
+     "angle": 24,
+     "lookY": 1.3
+    }
+   ],
+   "actors": [
+    {
+     "id": "me",
+     "at": [
+      -0.3,
+      3
+     ],
+     "face": 180,
+     "mood": "flat",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        -0.3,
+        -0.6
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "barber",
+     "at": [
+      0.3,
+      1.9
+     ],
+     "face": 0,
+     "mood": "happy",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        0.3,
+        -1.7
+       ],
+       "backwards": true,
+       "t": [
+        0,
+        "end"
+       ]
+      },
+      {
+       "a": "point",
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    }
+   ],
+   "word": 13
+  },
+  {
+   "say": "Weddings take four seconds.",
+   "note": "Bride and groom walk through the flower arch without slowing down, confetti",
+   "time": "day",
+   "cam": [
+    {
+     "on": [
+      3.5,
+      0.1,
+      -19.6
+     ],
+     "dist": 6.6,
+     "height": 1.9,
+     "angle": -8
+    },
+    {
+     "on": [
+      3.5,
+      0.1,
+      -19.6
+     ],
+     "dist": 5.8,
+     "height": 1.8,
+     "angle": -3
+    }
+   ],
+   "actors": [
+    {
+     "id": "bride",
+     "at": [
+      2.95,
+      0.1,
+      -21.9
+     ],
+     "face": 0,
+     "mood": "love",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        2.95,
+        0.1,
+        -19.2
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "groom",
+     "at": [
+      4.05,
+      0.1,
+      -21.9
+     ],
+     "face": 0,
+     "mood": "love",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        4.05,
+        0.1,
+        -19.2
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "burst",
+     "at": "arch",
+     "t": "w1",
+     "n": 90
+    }
+   ],
+   "word": 20
+  },
+  {
+   "say": "There's one bench in the square. Nobody knows what it's for.",
+   "note": "Me and the barber walk past the empty bench from both sides and stare at it",
+   "time": "day",
+   "cam": [
+    {
+     "on": [
+      -4.4,
+      0.1,
+      -17
+     ],
+     "dist": 6.2,
+     "height": 2,
+     "angle": 30,
+     "lookY": 1
+    },
+    {
+     "on": [
+      -4.4,
+      0.1,
+      -17
+     ],
+     "dist": 5.7,
+     "height": 1.9,
+     "angle": 27,
+     "lookY": 1
+    }
+   ],
+   "actors": [
+    {
+     "id": "me",
+     "at": [
+      -4.9,
+      0.1,
+      -20.6
+     ],
+     "face": 18,
+     "mood": "flat",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        -3.4,
+        0.1,
+        -16
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      },
+      {
+       "a": "look",
+       "to": "bench",
+       "t": [
+        "w1",
+        "w5"
+       ]
+      },
+      {
+       "a": "shake",
+       "t": [
+        "w6",
+        "end"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "barber",
+     "at": [
+      -5.6,
+      0.1,
+      -22.6
+     ],
+     "face": 18,
+     "mood": "flat",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        -4.4,
+        0.1,
+        -18.9
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      },
+      {
+       "a": "look",
+       "to": "bench",
+       "t": [
+        "w3",
+        "end"
+       ]
+      }
+     ]
+    }
+   ],
+   "word": 24
+  },
+  {
+   "say": "Every morning, I walk past the girl next door.",
+   "note": "I walk towards us down the street, she passes me going the other way",
+   "time": "morning",
+   "cam": [
+    {
+     "on": "me",
+     "dist": 4.6,
+     "height": 1.7,
+     "angle": -12,
+     "lookY": 1.3
+    },
+    {
+     "on": "me",
+     "dist": 4,
+     "height": 1.6,
+     "angle": -8,
+     "lookY": 1.3
+    }
+   ],
+   "actors": [
+    {
+     "id": "me",
+     "at": [
+      -0.5,
+      -3.2
+     ],
+     "face": 0,
+     "mood": "happy",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        -0.5,
+        1.6
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      },
+      {
+       "a": "mood",
+       "to": "love",
+       "t": "w5"
+      }
+     ]
+    },
+    {
+     "id": "girl",
+     "at": [
+      1.1,
+      2.2
+     ],
+     "face": 180,
+     "mood": "happy",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        1.1,
+        -2.6
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    }
+   ],
+   "word": 35
+  },
+  {
+   "say": "She walks the other way.",
+   "note": "Reverse angle: her face, walking towards us, me from behind walking away",
+   "time": "morning",
+   "cam": [
+    {
+     "on": "girl",
+     "dist": 4.4,
+     "height": 1.7,
+     "angle": 168,
+     "lookY": 1.3
+    },
+    {
+     "on": "girl",
+     "dist": 3.8,
+     "height": 1.6,
+     "angle": 172,
+     "lookY": 1.3
+    }
+   ],
+   "actors": [
+    {
+     "id": "girl",
+     "at": [
+      0.6,
+      2.4
+     ],
+     "face": 180,
+     "mood": "happy",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        0.6,
+        -0.4
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "me",
+     "at": [
+      -0.5,
+      -0.6
+     ],
+     "face": 0,
+     "mood": "love",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        -0.5,
+        2.2
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    }
+   ],
+   "word": 44
+  },
+  {
+   "say": "So we get one second a day.",
+   "note": "From above: the two of them cross in the middle of the street",
+   "time": "morning",
+   "label": "1 SECOND",
+   "cam": [
+    {
+     "on": [
+      0,
+      0,
+      1
+     ],
+     "dist": 7.6,
+     "height": 3.6,
+     "angle": 4,
+     "lookY": 0.9
+    },
+    {
+     "on": [
+      0,
+      0,
+      1
+     ],
+     "dist": 6.6,
+     "height": 3.2,
+     "angle": 0,
+     "lookY": 0.9
+    }
+   ],
+   "actors": [
+    {
+     "id": "me",
+     "at": [
+      -0.5,
+      -0.9
+     ],
+     "face": 0,
+     "mood": "happy",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        -0.5,
+        2.9
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      },
+      {
+       "a": "look",
+       "to": "girl",
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "girl",
+     "at": [
+      0.6,
+      2.9
+     ],
+     "face": 180,
+     "mood": "happy",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        0.6,
+        -0.9
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      },
+      {
+       "a": "look",
+       "to": "me",
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    }
+   ],
+   "word": 49
+  },
+  {
+   "say": "\"Hi.\"",
+   "note": "Me, close, still walking, quick wave",
+   "time": "morning",
+   "cam": [
+    {
+     "on": "me",
+     "dist": 3.4,
+     "height": 1.5,
+     "angle": -6,
+     "lookY": 1.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "me",
+     "at": [
+      -0.5,
+      0.6
+     ],
+     "face": 0,
+     "mood": "happy",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        -0.5,
+        1.5
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      },
+      {
+       "a": "wave",
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    }
+   ],
+   "word": 56
+  },
+  {
+   "say": "\"Hi.\"",
+   "note": "Her, close, still walking, quick wave",
+   "time": "morning",
+   "cam": [
+    {
+     "on": "girl",
+     "dist": 3.4,
+     "height": 1.5,
+     "angle": 174,
+     "lookY": 1.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "girl",
+     "at": [
+      0.6,
+      1.4
+     ],
+     "face": 180,
+     "mood": "happy",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        0.6,
+        0.5
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      },
+      {
+       "a": "wave",
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    }
+   ],
+   "word": 57
+  },
+  {
+   "say": "Then one day, she tripped. And stopped.",
+   "note": "She trips over a loose brick and falls, her GO sign bursts and goes grey",
+   "time": "day",
+   "cam": [
+    {
+     "on": "girl",
+     "dist": 5,
+     "height": 1.7,
+     "angle": 170,
+     "lookY": 1.2
+    },
+    {
+     "t": "w4",
+     "on": "girl",
+     "dist": 4.6,
+     "height": 1.7,
+     "angle": 172,
+     "lookY": 1
+    },
+    {
+     "on": "girl",
+     "dist": 4.2,
+     "height": 2.6,
+     "angle": 174,
+     "lookY": 0.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "girl",
+     "at": [
+      0.6,
+      3
+     ],
+     "face": 180,
+     "mood": "happy",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        0.6,
+        0.9
+       ],
+       "t": [
+        0,
+        "w4"
+       ]
+      },
+      {
+       "a": "mood",
+       "to": "shock",
+       "t": "w4"
+      },
+      {
+       "a": "fall",
+       "t": "w4"
+      },
+      {
+       "a": "pop",
+       "t": "w5"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "at": [
+      0.6,
+      0.06,
+      0.75
+     ],
+     "size": [
+      0.3,
+      0.12,
+      0.18
+     ],
+     "color": "#B5533C"
+    }
+   ],
+   "word": 58
+  },
+  {
+   "say": "Nobody had ever seen that before.",
+   "note": "Barber, bride and groom keep walking past her, heads turned, shocked",
+   "time": "day",
+   "cam": [
+    {
+     "on": [
+      0.4,
+      0,
+      2.2
+     ],
+     "dist": 7,
+     "height": 3.4,
+     "angle": 4,
+     "lookY": 0.4
+    },
+    {
+     "on": [
+      0.4,
+      0,
+      2.2
+     ],
+     "dist": 6.4,
+     "height": 3.2,
+     "angle": 0,
+     "lookY": 0.4
+    }
+   ],
+   "actors": [
+    {
+     "id": "girl",
+     "at": [
+      0.6,
+      0.9
+     ],
+     "face": 180,
+     "mood": "sad",
+     "badgeOff": true,
+     "acts": [
+      {
+       "a": "fall",
+       "t": 0
+      }
+     ]
+    },
+    {
+     "id": "barber",
+     "at": [
+      -1.2,
+      -2.2
+     ],
+     "face": 0,
+     "mood": "shock",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        -1.2,
+        0.2
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      },
+      {
+       "a": "look",
+       "to": "girl",
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bride",
+     "at": [
+      1.9,
+      -2.6
+     ],
+     "face": 0,
+     "mood": "shock",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        1.9,
+        -0.4
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      },
+      {
+       "a": "look",
+       "to": "girl",
+       "t": [
+        0,
+        "end"
+       ]
+      },
+      {
+       "a": "handMouth",
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "groom",
+     "at": [
+      0.3,
+      -3
+     ],
+     "face": 0,
+     "mood": "shock",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        0.3,
+        -1
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      },
+      {
+       "a": "look",
+       "to": "girl",
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "at": [
+      0.6,
+      0.06,
+      0.75
+     ],
+     "size": [
+      0.3,
+      0.12,
+      0.18
+     ],
+     "color": "#B5533C"
+    }
+   ],
+   "word": 65
+  },
+  {
+   "say": "I couldn't stop to help her.",
+   "note": "I walk past her, looking down at her, sad",
+   "time": "day",
+   "cam": [
+    {
+     "on": [
+      0,
+      0,
+      2
+     ],
+     "dist": 6.4,
+     "height": 3,
+     "angle": 20,
+     "lookY": 0.7
+    },
+    {
+     "on": [
+      0,
+      0,
+      2
+     ],
+     "dist": 5.6,
+     "height": 2.8,
+     "angle": 16,
+     "lookY": 0.7
+    }
+   ],
+   "actors": [
+    {
+     "id": "girl",
+     "at": [
+      0.6,
+      0.9
+     ],
+     "face": 180,
+     "mood": "sad",
+     "badgeOff": true,
+     "acts": [
+      {
+       "a": "fall",
+       "t": 0
+      }
+     ]
+    },
+    {
+     "id": "me",
+     "at": [
+      -0.8,
+      -1.6
+     ],
+     "face": 0,
+     "mood": "sad",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        -0.8,
+        1.6
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      },
+      {
+       "a": "look",
+       "to": "girl",
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "box",
+     "at": [
+      0.6,
+      0.06,
+      0.75
+     ],
+     "size": [
+      0.3,
+      0.12,
+      0.18
+     ],
+     "color": "#B5533C"
+    }
+   ],
+   "word": 71
+  },
+  {
+   "say": "So I walked in circles around her,",
+   "note": "From above: I walk a full circle around her while she lies there",
+   "time": "day",
+   "cam": [
+    {
+     "on": [
+      0.6,
+      0,
+      2.2
+     ],
+     "dist": 7.8,
+     "height": 5.6,
+     "angle": 5,
+     "lookY": 0
+    },
+    {
+     "on": [
+      0.6,
+      0,
+      2.2
+     ],
+     "dist": 7.2,
+     "height": 5.2,
+     "angle": 0,
+     "lookY": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "girl",
+     "at": [
+      0.6,
+      0.9
+     ],
+     "face": 180,
+     "mood": "sad",
+     "badgeOff": true,
+     "acts": [
+      {
+       "a": "fall",
+       "t": 0
+      }
+     ]
+    },
+    {
+     "id": "me",
+     "at": [
+      1.8,
+      3
+     ],
+     "face": 180,
+     "mood": "sad",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        2.3,
+        1.8
+       ],
+       "t": [
+        0,
+        0.496
+       ]
+      },
+      {
+       "a": "walk",
+       "to": [
+        1.8,
+        0.6
+       ],
+       "t": [
+        0.496,
+        0.992
+       ]
+      },
+      {
+       "a": "walk",
+       "to": [
+        0.6,
+        0.1
+       ],
+       "t": [
+        0.992,
+        1.488
+       ]
+      },
+      {
+       "a": "walk",
+       "to": [
+        -0.6,
+        0.6
+       ],
+       "t": [
+        1.488,
+        1.984
+       ]
+      },
+      {
+       "a": "walk",
+       "to": [
+        -1.1,
+        1.8
+       ],
+       "t": [
+        1.984,
+        "end"
+       ]
+      }
+     ]
+    }
+   ],
+   "word": 77
+  },
+  {
+   "say": "until she got up.",
+   "note": "She is back on her feet, hops, her GO is lit again; I am still circling",
+   "time": "day",
+   "cam": [
+    {
+     "on": "girl",
+     "dist": 4.6,
+     "height": 1.7,
+     "angle": 172,
+     "lookY": 1.3
+    },
+    {
+     "on": "girl",
+     "dist": 4,
+     "height": 1.6,
+     "angle": 176,
+     "lookY": 1.3
+    }
+   ],
+   "actors": [
+    {
+     "id": "girl",
+     "at": [
+      0.6,
+      0.9
+     ],
+     "face": 180,
+     "mood": "happy",
+     "acts": [
+      {
+       "a": "hop",
+       "t": 0.1
+      },
+      {
+       "a": "walk",
+       "to": [
+        0.6,
+        -0.6
+       ],
+       "t": [
+        0.5,
+        "end"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "me",
+     "at": [
+      1.25,
+      3.2
+     ],
+     "face": 180,
+     "mood": "happy",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        1.2,
+        1.5
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    }
+   ],
+   "word": 84
+  },
+  {
+   "say": "Then I noticed: the rule never says which way.",
+   "note": "Close on me walking, I look up at my own GO sign and smile",
+   "time": "day",
+   "cam": [
+    {
+     "on": "me",
+     "dist": 3.6,
+     "height": 1.5,
+     "angle": -6,
+     "lookY": 1.5
+    },
+    {
+     "on": "me",
+     "dist": 3.3,
+     "height": 1.5,
+     "angle": -3,
+     "lookY": 1.5
+    }
+   ],
+   "actors": [
+    {
+     "id": "me",
+     "at": [
+      -0.5,
+      -2.6
+     ],
+     "face": 0,
+     "mood": "flat",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        -0.5,
+        1.6
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      },
+      {
+       "a": "lookUp",
+       "t": [
+        "w3",
+        "w6"
+       ]
+      },
+      {
+       "a": "mood",
+       "to": "happy",
+       "t": "w6"
+      }
+     ]
+    }
+   ],
+   "word": 88
+  },
+  {
+   "say": "So I turned around.",
+   "note": "Reverse angle on her: behind her I stop going away, turn and walk after her",
+   "time": "day",
+   "cam": [
+    {
+     "on": "girl",
+     "dist": 5.2,
+     "height": 1.8,
+     "angle": 178,
+     "lookY": 1.2
+    },
+    {
+     "on": "girl",
+     "dist": 4.6,
+     "height": 1.7,
+     "angle": 180,
+     "lookY": 1.2
+    }
+   ],
+   "actors": [
+    {
+     "id": "girl",
+     "at": [
+      0.6,
+      1
+     ],
+     "face": 180,
+     "mood": "happy",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        0.6,
+        -1.2
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "me",
+     "at": [
+      -0.45,
+      1.8
+     ],
+     "face": 0,
+     "mood": "happy",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        -0.45,
+        2.6
+       ],
+       "t": [
+        0,
+        "w2"
+       ]
+      },
+      {
+       "a": "walk",
+       "to": [
+        -0.45,
+        0.4
+       ],
+       "t": [
+        "w2",
+        "end"
+       ]
+      }
+     ]
+    }
+   ],
+   "word": 97
+  },
+  {
+   "say": "Now we walk the same way, every day.",
+   "note": "Side by side towards us at sunset, both smiling",
+   "time": "sunset",
+   "cam": [
+    {
+     "on": [
+      "me",
+      "girl"
+     ],
+     "dist": 5,
+     "height": 1.7,
+     "angle": 176,
+     "lookY": 1.3
+    },
+    {
+     "on": [
+      "me",
+      "girl"
+     ],
+     "dist": 4,
+     "height": 1.6,
+     "angle": 180,
+     "lookY": 1.35
+    }
+   ],
+   "actors": [
+    {
+     "id": "girl",
+     "at": [
+      0.5,
+      3
+     ],
+     "face": 180,
+     "mood": "love",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        0.5,
+        -1.2
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      },
+      {
+       "a": "look",
+       "to": "me",
+       "t": [
+        "w3",
+        "w6"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "me",
+     "at": [
+      -0.5,
+      3
+     ],
+     "face": 180,
+     "mood": "love",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        -0.5,
+        -1.2
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      },
+      {
+       "a": "look",
+       "to": "girl",
+       "t": [
+        "w3",
+        "w6"
+       ]
+      }
+     ]
+    }
+   ],
+   "word": 101
+  },
+  {
+   "say": "We still don't know what the bench is for.",
+   "note": "The two of us walk past the bench together and both stare at it",
+   "time": "sunset",
+   "cam": [
+    {
+     "on": [
+      -3.8,
+      0.1,
+      -17
+     ],
+     "dist": 6.2,
+     "height": 2,
+     "angle": 25,
+     "lookY": 1
+    },
+    {
+     "on": [
+      -3.8,
+      0.1,
+      -17
+     ],
+     "dist": 5.6,
+     "height": 1.9,
+     "angle": 20,
+     "lookY": 1
+    }
+   ],
+   "actors": [
+    {
+     "id": "me",
+     "at": [
+      -4.4,
+      0.1,
+      -20
+     ],
+     "face": 15,
+     "mood": "happy",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        -3.3,
+        0.1,
+        -15.8
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      },
+      {
+       "a": "look",
+       "to": "bench",
+       "t": [
+        "w2",
+        "w7"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "girl",
+     "at": [
+      -3.7,
+      0.1,
+      -20.3
+     ],
+     "face": 15,
+     "mood": "happy",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        -2.7,
+        0.1,
+        -16.1
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      },
+      {
+       "a": "look",
+       "to": "bench",
+       "t": [
+        "w2",
+        "w7"
+       ]
+      }
+     ]
+    }
+   ],
+   "word": 109
+  },
+  {
+   "say": "Because...",
+   "note": "Camera lifts back to the first frame: the whole square, everyone still walking",
+   "time": "morning",
+   "cam": [
+    {
+     "on": "square",
+     "dist": 9,
+     "height": 2.6,
+     "angle": -6
+    },
+    {
+     "on": "square",
+     "dist": 17,
+     "height": 6.4,
+     "angle": 8
+    }
+   ],
+   "actors": [
+    {
+     "id": "me",
+     "at": [
+      -2.2,
+      0.1,
+      -20.6
+     ],
+     "face": 0,
+     "mood": "love",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        -0.4,
+        0.1,
+        -16.6
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "girl",
+     "at": [
+      -1.3,
+      0.1,
+      -20.9
+     ],
+     "face": 0,
+     "mood": "love",
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        0.5,
+        0.1,
+        -16.9
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "barber",
+     "at": [
+      -0.5,
+      0.1,
+      -17.4
+     ],
+     "face": -30,
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        -3.2,
+        0.1,
+        -19.6
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bride",
+     "at": [
+      1.2,
+      0.1,
+      -21
+     ],
+     "face": 20,
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        3,
+        0.1,
+        -17.2
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "groom",
+     "at": [
+      2.1,
+      0.1,
+      -21.2
+     ],
+     "face": 20,
+     "acts": [
+      {
+       "a": "walk",
+       "to": [
+        3.9,
+        0.1,
+        -17.4
+       ],
+       "t": [
+        0,
+        "end"
+       ]
+      }
+     ]
+    }
+   ],
+   "word": 118
+  }
+ ],
+ "narration": "In this town, nobody is allowed to stop walking. We even sleep walking. The barber cuts your hair walking backwards. Weddings take four seconds. There's one bench in the square. Nobody knows what it's for. Every morning, I walk past the girl next door. She walks the other way. So we get one second a day. \"Hi.\" \"Hi.\" Then one day, she tripped. And stopped. Nobody had ever seen that before. I couldn't stop to help her. So I walked in circles around her, until she got up. Then I noticed: the rule never says which way. So I turned around. Now we walk the same way, every day. We still don't know what the bench is for. Because...",
+ "words": [
+  {
+   "w": "In",
+   "s": 0.25,
+   "e": 0.496
+  },
+  {
+   "w": "this",
+   "s": 0.516,
+   "e": 0.838
+  },
+  {
+   "w": "town,",
+   "s": 0.858,
+   "e": 1.18
+  },
+  {
+   "w": "nobody",
+   "s": 1.32,
+   "e": 1.718
+  },
+  {
+   "w": "is",
+   "s": 1.738,
+   "e": 1.984
+  },
+  {
+   "w": "allowed",
+   "s": 2.004,
+   "e": 2.44
+  },
+  {
+   "w": "to",
+   "s": 2.46,
+   "e": 2.706
+  },
+  {
+   "w": "stop",
+   "s": 2.726,
+   "e": 3.048
+  },
+  {
+   "w": "walking.",
+   "s": 3.068,
+   "e": 3.504
+  },
+  {
+   "w": "We",
+   "s": 3.844,
+   "e": 4.09
+  },
+  {
+   "w": "even",
+   "s": 4.11,
+   "e": 4.432
+  },
+  {
+   "w": "sleep",
+   "s": 4.452,
+   "e": 4.812
+  },
+  {
+   "w": "walking.",
+   "s": 4.832,
+   "e": 5.268
+  },
+  {
+   "w": "The",
+   "s": 5.608,
+   "e": 5.892
+  },
+  {
+   "w": "barber",
+   "s": 5.912,
+   "e": 6.31
+  },
+  {
+   "w": "cuts",
+   "s": 6.33,
+   "e": 6.652
+  },
+  {
+   "w": "your",
+   "s": 6.672,
+   "e": 6.994
+  },
+  {
+   "w": "hair",
+   "s": 7.014,
+   "e": 7.336
+  },
+  {
+   "w": "walking",
+   "s": 7.356,
+   "e": 7.792
+  },
+  {
+   "w": "backwards.",
+   "s": 7.812,
+   "e": 8.324
+  },
+  {
+   "w": "Weddings",
+   "s": 8.664,
+   "e": 9.138
+  },
+  {
+   "w": "take",
+   "s": 9.158,
+   "e": 9.48
+  },
+  {
+   "w": "four",
+   "s": 9.5,
+   "e": 9.822
+  },
+  {
+   "w": "seconds.",
+   "s": 9.842,
+   "e": 10.278
+  },
+  {
+   "w": "There's",
+   "s": 10.618,
+   "e": 11.054
+  },
+  {
+   "w": "one",
+   "s": 11.074,
+   "e": 11.358
+  },
+  {
+   "w": "bench",
+   "s": 11.378,
+   "e": 11.738
+  },
+  {
+   "w": "in",
+   "s": 11.758,
+   "e": 12.004
+  },
+  {
+   "w": "the",
+   "s": 12.024,
+   "e": 12.308
+  },
+  {
+   "w": "square.",
+   "s": 12.328,
+   "e": 12.726
+  },
+  {
+   "w": "Nobody",
+   "s": 13.066,
+   "e": 13.464
+  },
+  {
+   "w": "knows",
+   "s": 13.484,
+   "e": 13.844
+  },
+  {
+   "w": "what",
+   "s": 13.864,
+   "e": 14.186
+  },
+  {
+   "w": "it's",
+   "s": 14.206,
+   "e": 14.528
+  },
+  {
+   "w": "for.",
+   "s": 14.548,
+   "e": 14.832
+  },
+  {
+   "w": "Every",
+   "s": 15.172,
+   "e": 15.532
+  },
+  {
+   "w": "morning,",
+   "s": 15.552,
+   "e": 15.988
+  },
+  {
+   "w": "I",
+   "s": 16.128,
+   "e": 16.336
+  },
+  {
+   "w": "walk",
+   "s": 16.356,
+   "e": 16.678
+  },
+  {
+   "w": "past",
+   "s": 16.698,
+   "e": 17.02
+  },
+  {
+   "w": "the",
+   "s": 17.04,
+   "e": 17.324
+  },
+  {
+   "w": "girl",
+   "s": 17.344,
+   "e": 17.666
+  },
+  {
+   "w": "next",
+   "s": 17.686,
+   "e": 18.008
+  },
+  {
+   "w": "door.",
+   "s": 18.028,
+   "e": 18.35
+  },
+  {
+   "w": "She",
+   "s": 18.69,
+   "e": 18.974
+  },
+  {
+   "w": "walks",
+   "s": 18.994,
+   "e": 19.354
+  },
+  {
+   "w": "the",
+   "s": 19.374,
+   "e": 19.658
+  },
+  {
+   "w": "other",
+   "s": 19.678,
+   "e": 20.038
+  },
+  {
+   "w": "way.",
+   "s": 20.058,
+   "e": 20.342
+  },
+  {
+   "w": "So",
+   "s": 20.682,
+   "e": 20.928
+  },
+  {
+   "w": "we",
+   "s": 20.948,
+   "e": 21.194
+  },
+  {
+   "w": "get",
+   "s": 21.214,
+   "e": 21.498
+  },
+  {
+   "w": "one",
+   "s": 21.518,
+   "e": 21.802
+  },
+  {
+   "w": "second",
+   "s": 21.822,
+   "e": 22.22
+  },
+  {
+   "w": "a",
+   "s": 22.24,
+   "e": 22.448
+  },
+  {
+   "w": "day.",
+   "s": 22.468,
+   "e": 22.752
+  },
+  {
+   "w": "\"Hi.\"",
+   "s": 23.092,
+   "e": 23.338
+  },
+  {
+   "w": "\"Hi.\"",
+   "s": 23.678,
+   "e": 23.924
+  },
+  {
+   "w": "Then",
+   "s": 24.264,
+   "e": 24.586
+  },
+  {
+   "w": "one",
+   "s": 24.606,
+   "e": 24.89
+  },
+  {
+   "w": "day,",
+   "s": 24.91,
+   "e": 25.194
+  },
+  {
+   "w": "she",
+   "s": 25.334,
+   "e": 25.618
+  },
+  {
+   "w": "tripped.",
+   "s": 25.638,
+   "e": 26.074
+  },
+  {
+   "w": "And",
+   "s": 26.414,
+   "e": 26.698
+  },
+  {
+   "w": "stopped.",
+   "s": 26.718,
+   "e": 27.154
+  },
+  {
+   "w": "Nobody",
+   "s": 27.494,
+   "e": 27.892
+  },
+  {
+   "w": "had",
+   "s": 27.912,
+   "e": 28.196
+  },
+  {
+   "w": "ever",
+   "s": 28.216,
+   "e": 28.538
+  },
+  {
+   "w": "seen",
+   "s": 28.558,
+   "e": 28.88
+  },
+  {
+   "w": "that",
+   "s": 28.9,
+   "e": 29.222
+  },
+  {
+   "w": "before.",
+   "s": 29.242,
+   "e": 29.64
+  },
+  {
+   "w": "I",
+   "s": 29.98,
+   "e": 30.188
+  },
+  {
+   "w": "couldn't",
+   "s": 30.208,
+   "e": 30.682
+  },
+  {
+   "w": "stop",
+   "s": 30.702,
+   "e": 31.024
+  },
+  {
+   "w": "to",
+   "s": 31.044,
+   "e": 31.29
+  },
+  {
+   "w": "help",
+   "s": 31.31,
+   "e": 31.632
+  },
+  {
+   "w": "her.",
+   "s": 31.652,
+   "e": 31.936
+  },
+  {
+   "w": "So",
+   "s": 32.276,
+   "e": 32.522
+  },
+  {
+   "w": "I",
+   "s": 32.542,
+   "e": 32.75
+  },
+  {
+   "w": "walked",
+   "s": 32.77,
+   "e": 33.168
+  },
+  {
+   "w": "in",
+   "s": 33.188,
+   "e": 33.434
+  },
+  {
+   "w": "circles",
+   "s": 33.454,
+   "e": 33.89
+  },
+  {
+   "w": "around",
+   "s": 33.91,
+   "e": 34.308
+  },
+  {
+   "w": "her,",
+   "s": 34.328,
+   "e": 34.612
+  },
+  {
+   "w": "until",
+   "s": 34.752,
+   "e": 35.112
+  },
+  {
+   "w": "she",
+   "s": 35.132,
+   "e": 35.416
+  },
+  {
+   "w": "got",
+   "s": 35.436,
+   "e": 35.72
+  },
+  {
+   "w": "up.",
+   "s": 35.74,
+   "e": 35.986
+  },
+  {
+   "w": "Then",
+   "s": 36.326,
+   "e": 36.648
+  },
+  {
+   "w": "I",
+   "s": 36.668,
+   "e": 36.876
+  },
+  {
+   "w": "noticed:",
+   "s": 36.896,
+   "e": 37.332
+  },
+  {
+   "w": "the",
+   "s": 37.472,
+   "e": 37.756
+  },
+  {
+   "w": "rule",
+   "s": 37.776,
+   "e": 38.098
+  },
+  {
+   "w": "never",
+   "s": 38.118,
+   "e": 38.478
+  },
+  {
+   "w": "says",
+   "s": 38.498,
+   "e": 38.82
+  },
+  {
+   "w": "which",
+   "s": 38.84,
+   "e": 39.2
+  },
+  {
+   "w": "way.",
+   "s": 39.22,
+   "e": 39.504
+  },
+  {
+   "w": "So",
+   "s": 39.844,
+   "e": 40.09
+  },
+  {
+   "w": "I",
+   "s": 40.11,
+   "e": 40.318
+  },
+  {
+   "w": "turned",
+   "s": 40.338,
+   "e": 40.736
+  },
+  {
+   "w": "around.",
+   "s": 40.756,
+   "e": 41.154
+  },
+  {
+   "w": "Now",
+   "s": 41.494,
+   "e": 41.778
+  },
+  {
+   "w": "we",
+   "s": 41.798,
+   "e": 42.044
+  },
+  {
+   "w": "walk",
+   "s": 42.064,
+   "e": 42.386
+  },
+  {
+   "w": "the",
+   "s": 42.406,
+   "e": 42.69
+  },
+  {
+   "w": "same",
+   "s": 42.71,
+   "e": 43.032
+  },
+  {
+   "w": "way,",
+   "s": 43.052,
+   "e": 43.336
+  },
+  {
+   "w": "every",
+   "s": 43.476,
+   "e": 43.836
+  },
+  {
+   "w": "day.",
+   "s": 43.856,
+   "e": 44.14
+  },
+  {
+   "w": "We",
+   "s": 44.48,
+   "e": 44.726
+  },
+  {
+   "w": "still",
+   "s": 44.746,
+   "e": 45.106
+  },
+  {
+   "w": "don't",
+   "s": 45.126,
+   "e": 45.486
+  },
+  {
+   "w": "know",
+   "s": 45.506,
+   "e": 45.828
+  },
+  {
+   "w": "what",
+   "s": 45.848,
+   "e": 46.17
+  },
+  {
+   "w": "the",
+   "s": 46.19,
+   "e": 46.474
+  },
+  {
+   "w": "bench",
+   "s": 46.494,
+   "e": 46.854
+  },
+  {
+   "w": "is",
+   "s": 46.874,
+   "e": 47.12
+  },
+  {
+   "w": "for.",
+   "s": 47.14,
+   "e": 47.424
+  },
+  {
+   "w": "Because...",
+   "s": 47.764,
+   "e": 48.2
+  }
+ ],
+ "voice": null
+}

@@ -1,0 +1,10 @@
+node_modules
+models
+public
+out
+work
+stories/*/check
+stories/*/voice*
+stories/*/*.mp4
+.DS_Store
+stories/walk-run/
